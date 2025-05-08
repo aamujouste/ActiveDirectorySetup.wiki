@@ -17,11 +17,29 @@ Eri muutettavat asetukset:
 5. IE Enhanced Security Configuration
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.1.namechange.png)
+_Miten vaihdetaan tietokoneen nimi_
 1. Tietokoneen nimen vaihto
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.2.remote.png)
+_Miten sallitaan Remote Desktop_
 2. Remote Desktop
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.3.internet.png)
+_IP-asetuksia_
 3. Verkkoasetukset
 
+![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.4.time.png)
+_Aikavyöhyke_
+4. Aikavyöhykkeen vaihto Suomen aikavyöhykkeeseen
+
+![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.5.security.png)
+_IE Enhanched Security Configuration_
+5. IE Enhanched Security Configuration sammutus
+
+Seuraavassa kuvassa on päivitetyt asetukset, jotka toimivat luokan A253 Hyper-V ympäristössä.
+![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.6.correctedsettings.png)
+_Oikeat asetukset_
+
+## Hakemistopalvelinroolin lisäys
+ActiveDirectory-rooli lisätään koneen nimi ja IP-asetusmuutosten jälkeen. Roolin lisäksi ei valita muita rooleja tai ominaisuuksia, joita ohjelma ei valitse automaattisesti. AD-roolin asetuksen jälkeen voi valita asennettavaksi useampia rooleja samalla kertaa.
+![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/3.0.ADRole.png)
