@@ -17,7 +17,6 @@ Muutettavat asetukset:
 4. Aikavyöhyke
 5. IE Enhanced Security Configuration
 
-
 1. ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.1.namechange.png)
 _Miten vaihdetaan tietokoneen nimi_
 
