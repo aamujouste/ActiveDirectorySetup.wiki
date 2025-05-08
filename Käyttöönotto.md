@@ -25,27 +25,27 @@ _Miten vaihdetaan tietokoneen nimi_
 ***
 
 2.
-![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.2.remote.png)
+![ServerManager]()
 _Miten sallitaan Remote Desktop_
 ***
 
 3.
-![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.3.internet.png)
+![ServerManager]()
 _IP-asetuksia_
 ***
 
 4.
-![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.4.time.png)
+![ServerManager]()
 _Aikavyöhyke_
 ***
 
 5.
-![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.5.security.png)
+![ServerManager]()
 _IE Enhanched Security Configuration_
 ***
 
 Seuraavassa kuvassa on päivitetyt asetukset, jotka toimivat luokan A253 Hyper-V ympäristössä.
-![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.6.correctedsettings.png)
+![ServerManager]()
 _Oikeat asetukset_
 
 ## Hakemistopalvelinroolin lisäys
