@@ -51,5 +51,8 @@ _Oikeat asetukset_
 ## Hakemistopalvelinroolin lisäys
 ActiveDirectory-rooli lisätään koneen nimi ja IP-asetusmuutosten jälkeen. Roolin lisäksi ei valita muita rooleja tai ominaisuuksia, joita ohjelma ei valitse automaattisesti. AD-roolin asetuksen jälkeen voi valita asennettavaksi useampia rooleja samalla kertaa.
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/3.0.ADRole.png)
+
 Kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, jossa on listattu AD:n hallintaan liittyvät työkalut, jotka asennetaan samalla. Muita ominaisuuksia ei valita näiden lisäksi.
 
+Kun rooli ja siihen liittyvät ominaisuudet on valittu, on mahdollista tallentaa tehdyt valinnat tulevaisuuden automaattiasennuksia varten:
+1[ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/3.1.export.png)
