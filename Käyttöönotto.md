@@ -20,7 +20,7 @@ Muutettavat asetukset:
 ***
 
 1.
-![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.1.namechange.png)
+![ServerManager]()
 _Miten vaihdetaan tietokoneen nimi_
 ***
 
