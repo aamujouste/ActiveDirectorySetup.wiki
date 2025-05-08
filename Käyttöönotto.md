@@ -57,3 +57,11 @@ Kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, jossa on listattu AD
 Kun rooli ja siihen liittyvät ominaisuudet on valittu, on mahdollista tallentaa tehdyt valinnat tulevaisuuden automaattiasennuksia varten:
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/3.1.export.png)
 _Palvelin voidaan käynnistää automaattisesti uudelleen roolin lisäyksen jälkeen (1). Tehdyt asetukset saadaan tallennettua XML-muodossa (2)._
+
+# Hakemistopalvelun asetukset
+Roolin lisäyksen jälkeen käynnistetään palvelun konfigurointiohjelma
+![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/4.0.promote.png)
+_Ohjelman voi käynnistää roolien lisäys -dialogista (1) tai jos sen on sulkenut, niin ilmoituksista (2)._
+
+Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luomiseen tai uuden hakemistopalvelimen lisäämiseen olemassa olevaan järjestelmään.
+![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/5.0.domainservices.png)
