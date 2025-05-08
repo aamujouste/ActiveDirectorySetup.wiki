@@ -9,6 +9,7 @@ _Server Manager -ohjelmalla tehdään käyttöönoton valmistelu ja varsinainen 
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.0.localserversettings.png)
 _Mitä asetuksia muutetaan_
+
 Eri muutettavat asetukset:
 1. Tietokoneen nimen vaihto
 2. Remote Desktop
@@ -18,22 +19,27 @@ Eri muutettavat asetukset:
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.1.namechange.png)
 _Miten vaihdetaan tietokoneen nimi_
+
 1. Tietokoneen nimen vaihto
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.2.remote.png)
 _Miten sallitaan Remote Desktop_
+
 2. Remote Desktop
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.3.internet.png)
 _IP-asetuksia_
+
 3. Verkkoasetukset
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.4.time.png)
 _Aikavyöhyke_
+
 4. Aikavyöhykkeen vaihto Suomen aikavyöhykkeeseen
 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.5.security.png)
 _IE Enhanched Security Configuration_
+
 5. IE Enhanched Security Configuration sammutus
 
 Seuraavassa kuvassa on päivitetyt asetukset, jotka toimivat luokan A253 Hyper-V ympäristössä.
