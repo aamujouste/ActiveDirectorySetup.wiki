@@ -81,3 +81,4 @@ Kun luodaan kokonaisuudessaan uusi järjestelmä, luodaan hakemistopuiden **mets
 ![NewForest](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/5.0.domainservices.png)
 
 _Kuvassa luodaan uusi metsä ja samalla toimialue `firma.intra`. Toimialuepääte `intra` on tarkoitettu ainoastaan organisaation sisäiseen liikenteeseen._
+
