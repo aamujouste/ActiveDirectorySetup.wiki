@@ -10,7 +10,7 @@ _Server Manager -ohjelmalla tehdään käyttöönoton valmistelu ja varsinainen 
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/2.0.localserversettings.png)
 _Mitä asetuksia muutetaan_
 
-Eri muutettavat asetukset:
+Muutettavat asetukset:
 1. Tietokoneen nimen vaihto
 2. Remote Desktop
 3. Verkkoasetukset
@@ -49,3 +49,4 @@ _Oikeat asetukset_
 ## Hakemistopalvelinroolin lisäys
 ActiveDirectory-rooli lisätään koneen nimi ja IP-asetusmuutosten jälkeen. Roolin lisäksi ei valita muita rooleja tai ominaisuuksia, joita ohjelma ei valitse automaattisesti. AD-roolin asetuksen jälkeen voi valita asennettavaksi useampia rooleja samalla kertaa.
 ![ServerManager](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/3.0.ADRole.png)
+Kun rooli on valittu, ohjelma avaa automaattisesti ikkunan, jossa on listattu AD:n hallintaan liittyvät työkalut, jotka asennetaan samalla. Muita ominiasuuksia ei valita näiden lisäksi.
