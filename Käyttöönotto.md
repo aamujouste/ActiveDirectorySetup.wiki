@@ -84,7 +84,7 @@ _Kuvassa luodaan uusi metsä ja samalla toimialue `firma.intra`. Toimialuepäät
 Kun luodaan ensimmäinen hakemistopalvelin, samalla asennetaan DNS-palvelin ja koneesta tulee metsää hallitseva hakemistopalvelin **Global Catalog Server (GC)**.
 ![Password](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/5.1.options.png)
 
-__Asetuksissa määritellään kuinka vanhoja Windows Server -versioita voi käyttää metsässä tai toimialueessa (1), asennetaanko DNS-palvelin (2) ja mikä on hakemistopalvelimen tietojen palautussalasana (3). Termi RODC viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tietoja ei voi suoraan päivittää, vaan se saa tietonsa toiselta palvelimelta.__
+_Asetuksissa määritellään kuinka vanhoja Windows Server -versioita voi käyttää metsässä tai toimialueessa (1), asennetaanko DNS-palvelin (2) ja mikä on hakemistopalvelimen tietojen palautussalasana (3). Termi RODC viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tietoja ei voi suoraan päivittää, vaan se saa tietonsa toiselta palvelimelta._
 
 Koska toimialueen ja metsän verkkotyyppi on `intra`, sitä ei löydy internetin DNS-hierarkiasta. Tästä syystä saadaan varoitus siitä ettei ns. DNS-delegointia voida tehdä. Jos tyyppi olisi esim. `com` delegoinnissa kerrottaisiin com-päätteistä vastaavalle internetin DNS-palvelimelle, mistä IP-osoitteista tämän organisaation DNS-palvelimet löytyvät. Verkkotyypit `intra`ja `local` on erityisesti tarkoitettu verkoille, joiden koneiden ei haluta missään tilanteessa näkyvän internetissä.
 
