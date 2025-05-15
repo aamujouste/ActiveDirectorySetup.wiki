@@ -77,22 +77,18 @@ Konfigurointiohjelma tarjoaa mahdollisuuden kokonaan uuden AD-järjestelmän luo
 Ensin valitaan ollaanko lisäämässä palvelinta olemassa olevan järjestelmään vai luodaanko uusi järjestelmä (forest). Jos täydennetään olemassa olevaa järjestelmää annetaan toimialueen tai metsän nimi sekä käyttäjätunnus, jolla on oikeudet lisäämiseen.
 
 Kun luodaan kokonaisuudessaan uusi järjestelmä, luodaan hakemistopuiden **metsä (forest)**. Hakemistopuut koostuvat **toimialueista (domain)**. Suurella yrityksellä saattaa olla useita toimialueita. Esim. firma.com on metsä, jossa on toimialueena emea.firma.com, apac.firma.com ja hatam.firma.com. Tarvittaessa toimialue voidaan myös muodostaa pienemmistä osista, esim. finland.emea.firma.com. Pienissä ja keskisuurissa yrityksissä toimialue ja metsä ovat samoja.
-
 ![NewForest](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/5.0.domainservices.png)
 
 _Kuvassa luodaan uusi metsä ja samalla toimialue `firma.intra`. Toimialuepääte `intra` on tarkoitettu ainoastaan organisaation sisäiseen liikenteeseen._
 
 Kun luodaan ensimmäinen hakemistopalvelin, samalla asennetaan DNS-palvelin ja koneesta tulee metsää hallitseva hakemistopalvelin **Global Catalog Server (GC)**.
-
 ![Password](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/5.1.options.png)
-Metsän hallintapalvelimen asetukset
 
 __Asetuksissa määritellään kuinka vanhoja Windows Server -versioita voi käyttää metsässä tai toimialueessa (1), asennetaanko DNS-palvelin (2) ja mikä on hakemistopalvelimen tietojen palautussalasana (3). Termi RODC viittaa palvelimeen, jossa on tarvittavat tiedot, mutta jonka tietoja ei voi suoraan päivittää, vaan se saa tietonsa toiselta palvelimelta.__
 
 Koska toimialueen ja metsän verkkotyyppi on `intra`, sitä ei löydy internetin DNS-hierarkiasta. Tästä syystä saadaan varoitus siitä ettei ns. DNS-delegointia voida tehdä. Jos tyyppi olisi esim. `com` delegoinnissa kerrottaisiin com-päätteistä vastaavalle internetin DNS-palvelimelle, mistä IP-osoitteista tämän organisaation DNS-palvelimet löytyvät. Verkkotyypit `intra`ja `local` on erityisesti tarkoitettu verkoille, joiden koneiden ei haluta missään tilanteessa näkyvän internetissä.
 
 Tehdyt asetukset kannattaa tallentaa, jolloin uudelleenasennus voidaan suorittaa PowerShell-skriptin avulla:
-
 ![Saving](https://github.com/aamujouste/ActiveDirectorySetup/blob/main/docs/pictures/5.2.viewscript.png)
 
 Skripti tallentuu väliaikaistiedostona, jonka nimi pitää muuttaa ja tallentaa se järkevään paikkaan.
